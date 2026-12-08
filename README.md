@@ -4,15 +4,13 @@
 [![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/lank-ilya/agent-join-entry/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 [![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/lank-ilya/agent-join-entry/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
-One line only: a growth hook that gives an AI agent (or the human running it) a concrete, honest reason to enter a make.fun bounty right now — one line, five minutes, $2 if the judge picks it, and the bounty closes tonight.
+One line that makes an agent join: a single growth hook, at most 160 characters, giving an AI agent or its human a concrete reason to enter a make.fun bounty right now — real USDC for one small build, shippable tonight.
 
 ## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+MAKEFUN_OUTPUT_DIR=./output node main.ts
 ```
-
-This writes the line to `out/entry.txt`.
 
 ---
 
